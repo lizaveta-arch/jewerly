@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль — Isabella</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark-theme.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="container">
+        <div class="icons-row-top">
+            <a href="#">Ярославль</a>
+            <a href="#">Отслеживание заказов</a>
+            <a href="#">Магазины</a>
+            <a href="#">Telegram</a>
+            <button id="themeToggle" class="theme-toggle-top">Темная тема</button>
+        </div>
+    </div>
+</div>
+
+<header class="header-main">
+    <div class="container">
+        <div class="header-wrapper">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none;">
+                    <h1>Isabella</h1>
+                </a>
+            </div>
+            <div class="icons-row">
+                <a href="catalog.html">Каталог</a>
+                <a href="#">Новое</a>
+                <a href="#">Актуальное</a>
+                <a href="profile.html">Профиль</a>
+                <a href="cart.html">Корзина</a>
+            </div>
+            <div class="search-area">
+                <form class="search-form" action="#" method="get">
+                    <input type="text" placeholder="Поиск по каталогу...">
+                    <button type="submit">Найти</button>
+                </form>
+            </div>
+            <div class="burger-menu" id="burgerBtn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="mobile-nav" id="mobileMenu">
+            <a href="catalog.html">Каталог</a>
+            <a href="#">Акции</a>
+            <a href="#">Избранное</a>
+            <a href="profile.html">Профиль</a>
+            <a href="cart.html">Корзина</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <h1 class="page-title">Профиль</h1>
+        
+        <div id="authContainer" class="auth-container">
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-tab="login">Вход</button>
+                <button class="auth-tab" data-tab="register">Регистрация</button>
+            </div>
+            
+            <div id="loginForm" class="auth-form active">
+                <h3>Вход в аккаунт</h3>
+                <input type="email" id="loginEmail" placeholder="Email" class="auth-input" title="Введите ваш email">
+                <input type="password" id="loginPassword" placeholder="Пароль" class="auth-input" title="Введите ваш пароль">
+                <button id="loginBtn" class="btn">Войти</button>
+                <div id="loginError" class="auth-error"></div>
+            </div>
+            
+            <div id="registerForm" class="auth-form">
+                <h3>Регистрация</h3>
+                <input type="text" id="regName" placeholder="ФИО" class="auth-input" title="Введите ваше полное имя">
+                <input type="email" id="regEmail" placeholder="Email" class="auth-input" title="Введите ваш email">
+                <input type="tel" id="regPhone" placeholder="Телефон" class="auth-input" title="Введите ваш номер телефона">
+                <input type="password" id="regPassword" placeholder="Пароль" class="auth-input" title="Придумайте пароль">
+                <button id="registerBtn" class="btn">Зарегистрироваться</button>
+                <div id="regError" class="auth-error"></div>
+            </div>
+        </div>
+        
+        <div id="profileContainer" class="profile-container hidden">
+            <div class="bonus-card">
+                <div class="bonus-card-inner">
+                    <div class="bonus-card-title">Isabella</div>
+                    <div class="bonus-card-subtitle">Бонусная карта</div>
+                    <div class="bonus-card-balance" id="bonusBalance">0</div>
+                    <div class="bonus-card-text">бонусов</div>
+                    <div class="bonus-card-hint">5% от каждой покупки</div>
+                </div>
+            </div>
+            
+            <div class="profile-info">
+                <h3>Личные данные</h3>
+                <div class="profile-field">
+                    <label for="profileName">ФИО</label>
+                    <input type="text" id="profileName" class="profile-input" placeholder="Ваше полное имя" title="Ваше полное имя">
+                </div>
+                <div class="profile-field">
+                    <label for="profilePhone">Телефон</label>
+                    <input type="tel" id="profilePhone" class="profile-input" placeholder="Номер телефона" title="Ваш номер телефона">
+                </div>
+                <div class="profile-field">
+                    <label for="profileEmail">Email</label>
+                    <input type="email" id="profileEmail" class="profile-input" placeholder="Email" title="Ваш email" disabled>
+                </div>
+                <button id="updateProfileBtn" class="btn">Сохранить изменения</button>
+                <button id="logoutBtn" class="btn logout">Выйти</button>
+            </div>
+            
+            <div class="profile-orders">
+                <h3>Мои заказы</h3>
+                <div id="ordersList" class="orders-list">
+                    <div class="loader">Загрузка...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Isabella</p>
+                <a href="#">О бренде</a>
+                <a href="#">Контакты</a>
+                <a href="#">Доставка и оплата</a>
+            </div>
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Помощь</p>
+                <a href="#">Возврат</a>
+                <a href="#">Размерная сетка</a>
+                <a href="#">Уход за украшениями</a>
+            </div>
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Каталог</p>
+                <a href="catalog.html">Украшения</a>
+                <a href="#">Часы</a>
+                <a href="#">Isabella Home</a>
+            </div>
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Мы в соцсетях</p>
+                <a href="#">Instagram</a>
+                <a href="#">Telegram</a>
+                <a href="#">VK</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 Isabella Jewellery. Все права защищены.
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

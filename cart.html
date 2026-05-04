@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина — Isabella</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark-theme.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="container">
+        <div class="icons-row-top">
+            <a href="#">Москва</a>
+            <a href="#">Отслеживание заказов</a>
+            <a href="#">Магазины</a>
+            <a href="#">Telegram</a>
+            <button id="themeToggle" class="theme-toggle-top">Темная тема</button>
+        </div>
+    </div>
+</div>
+
+<header class="header-main">
+    <div class="container">
+        <div class="header-wrapper">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none;">
+                    <h1>Isabella</h1>
+                </a>            
+            </div>
+            <div class="icons-row">
+                <a href="catalog.html">Каталог</a>
+                <a href="#">Акции</a>
+                <a href="#">Избранное</a>
+                <a href="profile.html">Профиль</a>
+                <a href="cart.html">Корзина</a>
+            </div>
+            <div class="search-area">
+                <form class="search-form" action="#" method="get">
+                    <input type="text" placeholder="Поиск по каталогу...">
+                    <button type="submit">Найти</button>
+                </form>
+            </div>
+            <div class="burger-menu" id="burgerBtn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="mobile-nav" id="mobileMenu">
+            <a href="catalog.html">Каталог</a>
+            <a href="#">Акции</a>
+            <a href="#">Избранное</a>
+            <a href="profile.html">Профиль</a>
+            <a href="cart.html">Корзина</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <h1 class="page-title">Корзина</h1>
+        
+        <div id="cartContainer" class="cart-container">
+            <div class="loader">Загрузка...</div>
+        </div>
+        
+        <div id="checkoutSection" class="checkout-section hidden">
+            <h3>Оформление заказа</h3>
+            <div class="pickup-addresses">
+                <label class="address-option">
+                    <input type="radio" name="pickup" value="ТРЦ «Альтаир», ул. Свободы, 10">
+                    ТРЦ «Альтаир», ул. Свободы, 10
+                </label>
+                <label class="address-option">
+                    <input type="radio" name="pickup" value="ТЦ «Ярославский», пр-т Ленина, 25">
+                    ТЦ «Ярославский», пр-т Ленина, 25
+                </label>
+                <label class="address-option">
+                    <input type="radio" name="pickup" value="Бутик Isabella, ул. Кирова, 5">
+                    Бутик Isabella, ул. Кирова, 5
+                </label>
+            </div>
+            <button id="createOrderBtn" class="btn btn-large">Оформить заказ</button>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Isabella</p>
+                <a href="#">О бренде</a>
+                <a href="#">Контакты</a>
+                <a href="#">Доставка и оплата</a>
+            </div>
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Помощь</p>
+                <a href="#">Возврат</a>
+                <a href="#">Размерная сетка</a>
+                <a href="#">Уход за украшениями</a>
+            </div>
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Каталог</p>
+                <a href="catalog.html">Украшения</a>
+                <a href="#">Часы</a>
+                <a href="#">Isabella Home</a>
+            </div>
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Мы в соцсетях</p>
+                <a href="#">Instagram</a>
+                <a href="#">Telegram</a>
+                <a href="#">VK</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 Isabella Jewellery. Все права защищены.
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

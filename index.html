@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isabella — Ювелирные украшения</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark-theme.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="container">
+        <div class="icons-row-top">
+            <a href="#">Ярославль</a>
+            <a href="#">Отслеживание заказов</a>
+            <a href="#">Магазины</a>
+            <a href="#">Telegram</a>
+            <button id="themeToggle" class="theme-toggle-top">Темная тема</button>
+        </div>
+    </div>
+</div>
+
+<header class="header-main">
+    <div class="container">
+        <div class="header-wrapper">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none;">
+                    <h1>Isabella</h1>
+                </a>
+            </div>
+            <div class="icons-row">
+                <a href="catalog.html">Каталог</a>
+                <a href="#" id="newLink">Новое</a>
+                <a href="#" id="actualLink">Актуальное</a>
+                <a href="profile.html">Профиль</a>
+                <a href="cart.html">Корзина</a>
+                
+            </div>
+            <div class="search-area">
+                <form class="search-form" action="#" method="get">
+                    <input type="text" placeholder="Поиск по каталогу...">
+                    <button type="submit">Найти</button>
+                </form>
+            </div>
+            <div class="burger-menu" id="burgerBtn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="mobile-nav" id="mobileMenu">
+            <a href="catalog.html">Каталог</a>
+            <a href="#" id="mobileNewLink">Новое</a>
+            <a href="#" id="mobileActualLink">Актуальное</a>
+            <a href="profile.html">Профиль</a>
+            <a href="cart.html">Корзина</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        
+        <div class="slider-section">
+            <div class="slider-container" id="mainSlider">
+                <div class="slider-track" id="sliderTrack">
+                    <div class="slide">
+                        <div class="slide-content">
+                            <h3>Весенняя коллекция 2025</h3>
+                            <p>Нежные оттенки и цветочные мотивы</p>
+                            <a href="#" class="btn">Смотреть новинки</a>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-content">
+                            <h3>Новые украшения</h3>
+                            <p>Свежие поступления этого сезона</p>
+                            <a href="#" class="btn">Выбрать</a>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-content">
+                            <h3>Isabella X Cupido</h3>
+                            <p>Коллекция "Пламенное сердце"</p>
+                            <a href="#" class="btn">Подробнее</a>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-content">
+                            <h3>Isabella Home</h3>
+                            <p>Украшения для дома и уюта</p>
+                            <a href="#" class="btn">Узнать больше</a>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn prev" id="prevBtn">❮</button>
+                <button class="slider-btn next" id="nextBtn">❯</button>
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </div>
+
+        <div class="categories-section">
+            <div class="section-header">
+                <h2 class="section-title">ОТКРОЙТЕ МИР ЮВЕЛИРНЫХ УКРАШЕНИЙ</h2>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="images/category-sharmy.jpg" alt="Шармы">
+                    </div>
+                    <div class="category-name">Шармы</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="images/category-kole.jpg" alt="Колье">
+                    </div>
+                    <div class="category-name">Колье</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="images/category-kulony.jpg" alt="Кулоны">
+                    </div>
+                    <div class="category-name">Кулоны</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="images/category-sergi.jpg" alt="Серьги">
+                    </div>
+                    <div class="category-name">Серьги</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="images/category-braslety.jpg" alt="Браслеты">
+                    </div>
+                    <div class="category-name">Браслеты</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="images/category-chasy.jpg" alt="Часы">
+                    </div>
+                    <div class="category-name">Часы</div>
+                </div>
+            </div>
+            <div class="categories-link">
+                <a href="catalog.html">Все украшения ></a>
+            </div>
+        </div>
+
+        <div class="collection-section" id="newCollection">
+            <div class="collection-wrapper">
+                <div class="collection-left">
+                    <div class="collection-photo">
+                        <img src="images/collection-photo.jpg" alt="Isabella X Cupido">
+                    </div>
+                </div>
+                <div class="collection-right">
+                    <div class="collection-header">
+                        <h3>Isabella X Cupido</h3>
+                        <a href="#" class="collection-link">Подробнее ></a>
+                    </div>
+                    <div class="scroll-container">
+                        <button class="scroll-btn scroll-left" id="scrollLeft">❮</button>
+                        <div class="scroll-products" id="scrollProducts">
+                            <div class="scroll-item">
+                                <div class="scroll-img">
+                                    <img src="images/cupido-kulon.jpg" alt="Кулон">
+                                </div>
+                                <div class="scroll-price">7 990 ₽</div>
+                                <div class="scroll-brand">CUPIDO</div>
+                                <div class="scroll-name">Кулон "Пламенное сердце"</div>
+                            </div>
+                            <div class="scroll-item">
+                                <div class="scroll-img">
+                                    <img src="images/cupido-sergi.jpg" alt="Серьги">
+                                </div>
+                                <div class="scroll-price">7 990 ₽</div>
+                                <div class="scroll-brand">CUPIDO</div>
+                                <div class="scroll-name">Серьги "Пламенное сердце"</div>
+                            </div>
+                            <div class="scroll-item">
+                                <div class="scroll-img">
+                                    <img src="images/cupido-kole.jpg" alt="Колье">
+                                </div>
+                                <div class="scroll-price">8 490 ₽</div>
+                                <div class="scroll-brand">CUPIDO</div>
+                                <div class="scroll-name">Колье "Пламенное сердце"</div>
+                            </div>
+                            <div class="scroll-item">
+                                <div class="scroll-img">
+                                    <img src="images/cupido-braslet.jpg" alt="Браслет">
+                                </div>
+                                <div class="scroll-price">12 990 ₽</div>
+                                <div class="scroll-brand">CUPIDO</div>
+                                <div class="scroll-name">Браслет "Пламенное сердце"</div>
+                            </div>
+                            <div class="scroll-item">
+                                <div class="scroll-img">
+                                    <img src="images/cupido-kolco.jpg" alt="Кольцо">
+                                </div>
+                                <div class="scroll-price">5 990 ₽</div>
+                                <div class="scroll-brand">CUPIDO</div>
+                                <div class="scroll-name">Кольцо "Пламенное сердце"</div>
+                            </div>
+                        </div>
+                        <button class="scroll-btn scroll-right" id="scrollRight">❯</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" id="actualSection">
+            <div class="section-title">Актуальное</div>
+            <div class="row">
+                <div class="col-3 col-md-6 col-sm-12">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="images/ring-vesnyaya-roza.jpg" alt="Кольцо Весенняя роза">
+                        </div>
+                        <div class="product-title">Кольцо «Весенняя роза»</div>
+                        <div class="product-price">4 990 ₽</div>
+                        <button class="btn-buy">В корзину</button>
+                    </div>
+                </div>
+                <div class="col-3 col-md-6 col-sm-12">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="images/earrings-izumrudnyy-sharm.jpg" alt="Серьги Изумрудный шарм">
+                        </div>
+                        <div class="product-title">Серьги «Изумрудный шарм»</div>
+                        <div class="product-price">7 290 ₽</div>
+                        <button class="btn-buy">В корзину</button>
+                    </div>
+                </div>
+                <div class="col-3 col-md-6 col-sm-12">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="images/bracelet-lyubov.jpg" alt="Браслет Любовь">
+                        </div>
+                        <div class="product-title">Браслет «Любовь»</div>
+                        <div class="product-price">11 500 ₽</div>
+                        <button class="btn-buy">В корзину</button>
+                    </div>
+                </div>
+                <div class="col-3 col-md-6 col-sm-12">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="images/watch-green-petal.jpg" alt="Часы Green Petal">
+                        </div>
+                        <div class="product-title">Часы «Green Petal»</div>
+                        <div class="product-price">24 990 ₽</div>
+                        <button class="btn-buy">В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="subscribe-section">
+            <div class="subscribe-wrapper">
+                <div class="subscribe-left">
+                    <h3>ПОЛЕЗНАЯ РАССЫЛКА</h3>
+                    <p class="subscribe-desc">
+                        Подпишитесь на новости — будьте в курсе актуальных предложений.<br>
+                        Присылаем подборки, анонсируем новые бренды и акции.
+                    </p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Email" class="subscribe-input">
+                        <button type="button" class="btn btn-green">Подписаться</button>
+                    </form>
+                    <p class="privacy-text">
+                        Нажимая кнопку «Подписаться», я соглашаюсь с политикой обработки персональных данных
+                    </p>
+                </div>
+                <div class="subscribe-right">
+                    <div class="subscribe-photo">
+                        <img src="images/subscribe-photo.jpg" alt="Isabella украшения">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Isabella</p>
+                <a href="#">О бренде</a>
+                <a href="#">Контакты</a>
+                <a href="#">Доставка и оплата</a>
+            </div>
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Помощь</p>
+                <a href="#">Возврат</a>
+                <a href="#">Размерная сетка</a>
+                <a href="#">Уход за украшениями</a>
+            </div>
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Каталог</p>
+                <a href="catalog.html">Украшения</a>
+                <a href="catalog.html">Часы</a>
+                <a href="catalog.html">Isabella Home</a>
+            </div>
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Мы в соцсетях</p>
+                <a href="#">Instagram</a>
+                <a href="#">Telegram</a>
+                <a href="#">VK</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 Isabella Jewellery. Все права защищены.
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

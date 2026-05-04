@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог — Isabella</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark-theme.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="container">
+        <div class="icons-row-top">
+            <a href="#">Ярославль</a>
+            <a href="#">Отслеживание заказов</a>
+            <a href="#">Магазины</a>
+            <a href="#">Telegram</a>
+            <button id="themeToggle" class="theme-toggle-top">Темная тема</button>
+        </div>
+    </div>
+</div>
+
+<header class="header-main">
+    <div class="container">
+        <div class="header-wrapper">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none;">
+                    <h1>Isabella</h1>
+                </a>
+            </div>
+            <div class="icons-row">
+                <a href="catalog.html">Каталог</a>
+                <a href="#">Новое</a>
+                <a href="#">Актуальное</a>
+                <a href="profile.html">Профиль</a>
+                <a href="cart.html">Корзина</a>
+            </div>
+            <div class="search-area">
+                <form class="search-form" action="#" method="get">
+                    <input type="text" placeholder="Поиск по каталогу...">
+                    <button type="submit">Найти</button>
+                </form>
+            </div>
+            <div class="burger-menu" id="burgerBtn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="mobile-nav" id="mobileMenu">
+            <a href="catalog.html">Каталог</a>
+            <a href="#">Новое</a>
+            <a href="#">Актуальное</a>
+            <a href="profile.html">Профиль</a>
+            <a href="cart.html">Корзина</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <div class="catalog-header">
+            <h1 class="page-title">Каталог украшений</h1>
+        </div>
+
+        <div class="catalog-wrapper">
+            <aside class="catalog-filters">
+                <h3>Фильтры</h3>
+                
+                <div class="filter-group">
+                    <label class="filter-label" for="sortSelect">Сортировка</label>
+                    <select id="sortSelect" class="filter-select" title="Сортировка товаров">
+                        <option value="default">По умолчанию</option>
+                        <option value="price_asc">Цена: по возрастанию</option>
+                        <option value="price_desc">Цена: по убыванию</option>
+                        <option value="name_asc">Название: А-Я</option>
+                        <option value="name_desc">Название: Я-А</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label class="filter-label" for="categorySelect">Категория</label>
+                    <select id="categorySelect" class="filter-select" title="Выбор категории">
+                        <option value="all">Все</option>
+                        <option value="кольца">Кольца</option>
+                        <option value="серьги">Серьги</option>
+                        <option value="браслеты">Браслеты</option>
+                        <option value="подвески">Подвески</option>
+                        <option value="часы">Часы</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label class="filter-label" for="materialSelect">Материал</label>
+                    <select id="materialSelect" class="filter-select" title="Выбор материала">
+                        <option value="all">Все</option>
+                        <option value="золото">Золото</option>
+                        <option value="серебро">Серебро</option>
+                        <option value="платина">Платина</option>
+                        <option value="родий">Родий</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label class="filter-label">Цена, ₽</label>
+                    <div class="price-range">
+                        <input type="number" id="priceMin" placeholder="от" class="price-input" title="Минимальная цена">
+                        <span class="price-sep">—</span>
+                        <input type="number" id="priceMax" placeholder="до" class="price-input" title="Максимальная цена">
+                    </div>
+                </div>
+
+                <button id="applyFilters" class="filter-btn">Применить</button>
+                <button id="resetFilters" class="filter-btn reset">Сбросить</button>
+            </aside>
+
+            <div class="catalog-products">
+                <div class="products-count" id="productsCount"></div>
+                <div class="row" id="productsContainer">
+                    <div class="loader">Загрузка...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Isabella</p>
+                <a href="#">О бренде</a>
+                <a href="#">Контакты</a>
+                <a href="#">Доставка и оплата</a>
+            </div>
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Помощь</p>
+                <a href="#">Возврат</a>
+                <a href="#">Размерная сетка</a>
+                <a href="#">Уход за украшениями</a>
+            </div>
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Каталог</p>
+                <a href="catalog.html">Украшения</a>
+                <a href="#">Часы</a>
+                <a href="#">Isabella Home</a>
+            </div>
+            <div class="col-3 col-md-6 col-sm-12 footer-col">
+                <p>Мы в соцсетях</p>
+                <a href="#">Instagram</a>
+                <a href="#">Telegram</a>
+                <a href="#">VK</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 Isabella Jewellery. Все права защищены.
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
